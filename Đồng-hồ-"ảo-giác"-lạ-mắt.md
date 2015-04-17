@@ -1,4 +1,4 @@
-[[http://rolexmanhdung.com/](Dong ho rolex chinh hang)]"ao giac" la mat Mot y tuong don gian ma thu vi khien cho moi nguoi cam thay chiec dong ho treo tuong tro nen thu vi hon nhieu lan.
+[Dong ho rolex chinh hang](http://rolexmanhdung.com/) "ao giac" la mat Mot y tuong don gian ma thu vi khien cho moi nguoi cam thay chiec dong ho treo tuong tro nen thu vi hon nhieu lan.
 
 Dong ho treo tuong la mot trong nhung vat dung quen thuoc trong cuoc song hang ngay cua tat ca chung ta. Tuy nhien, chung chi chu yeu phuc vu muc dich xem gio chu khong phai la mot mon do trang tri thu vi ma ban thuong thich thu ngam nhin ca buoi. De thay doi dieu do, nha thiet ke nguoi Hungary co ten Zoltan Kecskemeti da nay ra y tuong concept cua nhung chiec dong ho "ao giac" doc dao khien moi nguoi khong-the-roi-mat khoi chiec dong ho
 
